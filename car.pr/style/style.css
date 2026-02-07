@@ -1,0 +1,274 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Aboreto&family=Montserrat&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+@import './reset.css';
+html{
+    scroll-behavior: smooth;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    background-color: black;
+}
+.logo-text{
+    font-family: "Aboreto", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+.head {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+.navbar{
+    background-color: black;
+    height: 100px;
+}
+main{
+    flex: 1;
+    margin-top: 100px;
+}
+
+.nav-link{
+    color: #fff;
+    transition: color 0.3s ease;
+}
+.nav-link:hover{
+    color: #fff;
+    text-shadow: 0 0 8px rgba(255,255,255,0.8);
+}
+
+
+.avatar{
+    width: 40px;
+    height: 40px;
+    color: black;
+    border-radius: 100%;
+    background-color: #fff;
+    cursor: pointer;
+}
+
+.banner {
+    width: 100vw;
+}
+.home{
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    padding-top: 60px;
+    height: 100vh;
+}
+
+.content{
+    position: absolute;
+    text-align: center;
+    color: #fff;
+    top: 30px;
+    z-index: 1;
+}
+.bmw{
+    width: 650px;
+    margin-top: -18px;
+    z-index: -1;
+    background-color: black;
+    height: 433px;
+    
+
+}
+/* about us page */
+.au{
+    position: relative;
+    margin: 0;
+    padding: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: black;
+}
+.containerr{
+    width: 50%;
+    height: 100vh;
+    background-color: black;
+    background-image: url("https://i.pinimg.com/736x/7e/b2/61/7eb261ee0c18f5e0fa5974eb9c76f706.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.contentt{
+    position: absolute;
+    top: 160px;
+    left: 30px;
+    color: #fff;
+    flex: 1 1 50%;
+}
+.afiha{
+    flex: 1 1 50%;
+    display: flex;
+    justify-content: flex-end;
+    
+}
+/* video porsh */
+.bmww{
+    max-width: 700px;
+    height: 350px;
+    width: 100%;
+    border-radius: 8px;
+    
+}
+/* collection.html page */
+.grid-container {
+    display: grid;
+    justify-content: space-evenly;
+    gap: 15px;
+    padding: 20px;
+}
+.colctn-section{
+    width: 100%;
+    height: 100vh;
+}
+.title-coltcn{
+    font-size: 38px;
+    font-weight: 600;
+    color: #fff;
+}
+.card{
+    gap: 20px;
+    cursor: pointer;
+    width: 280px;
+    height: 430px;
+    background: rgb(96, 91, 94);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transition: transform 2 ease;
+} 
+.card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 0 8px rgba(255,255,255,0.8);
+}
+.card img{
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+}
+.card-text{
+    padding: 12px;
+    text-align: center;
+}
+.card h5{
+    font-size: 18px;
+    margin-bottom: 8px;
+    color: black;
+}
+.card p{
+    color: black;
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+.btn{
+    display: inline-block;
+    background: black;
+    color: white;
+    border-radius: 8px;
+    
+    
+}
+.btn:hover{
+    color: white;
+    background: #6c0964;
+}
+.blog{
+    max-width: 1280px;
+    height: 100vh;
+}
+.contact{
+    margin-top: 100px;
+    width: 100vw;
+    height: 100vh;
+    background-color: black;
+    color: white;
+}
+
+.contact_form {
+    padding: 50px;
+    border-radius: 20px;
+    width: 50%;
+    height: 520px;
+    flex-direction: column;
+    border-radius: 10px;
+    background: rgb(96, 91, 94);
+    box-shadow: 0 0 8px rgba(255,255,255,0.8);
+}
+.contact label{
+    margin: 10px 0 5px;
+}
+.contact input, .contact textarea {
+  padding: 10px;
+  border: 1px solid white;
+}
+
+input, textarea{
+  width: 100%;
+  color: white;
+  padding: 15px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+  border-radius: 20px;
+  border: 1px solid white;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+
+}
+label{
+  display: block;
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.Contact{
+    font-size: 17px;
+    color: white;
+}
+.logos {
+    display: flex;
+    gap: 10px;
+}
+.logo{
+    color: #fff;
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+}
+.container-profile {
+    width: 100%;
+    height: 100vh;
+    margin: 0 auto;
+    background-color: black;
+    
+}
+/* blog */
+.Blog{
+    background-color: #6c0964;
+    width: 100vw;
+    height: 100vh;
+}
+@media (max-width:768px) {
+    .btn{
+        display: none;
+    }
+}
+@media (max-width: 480px) {
+    .btn{
+        display: none;
+    }
+    .navbar-nav{
+        display: none;
+    }
+}
+
+
